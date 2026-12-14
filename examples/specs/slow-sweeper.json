@@ -1,0 +1,28 @@
+{
+  "name": "slow-sweeper",
+  "store": {
+    "ttlMs": "1m",
+    "capacity": 1000000,
+    "sweepIntervalMs": "20s",
+    "writeDelayMs": 0,
+    "reuse": false
+  },
+  "clock": {
+    "source": "wall",
+    "skewMs": 0
+  },
+  "traffic": {
+    "arrivalsPerSecond": 1
+  },
+  "retry": {
+    "maxAttempts": 2,
+    "baseDelayMs": "5s",
+    "factor": 2,
+    "capDelayMs": null,
+    "jitter": "none",
+    "attemptTimeoutMs": "1s"
+  },
+  "ordering": "reserve-commit",
+  "releaseOnFailure": true,
+  "targetSurvival": 0.999999
+}

@@ -1,0 +1,51 @@
+{
+  "name": "ttlproof",
+  "version": "0.1.0",
+  "description": "Prove that a dedupe record outlives every retry: coverage, capacity eviction and write ordering, with an executed witness",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "ttlproof": "bin/ttlproof.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./rules": "./src/rules.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "scripts",
+    "test",
+    "README.md",
+    "ARCHITECTURE.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node examples/demo.mjs",
+    "sync": "node scripts/check-rules-sync.mjs",
+    "check:readme": "node scripts/check-readme-commands.mjs",
+    "mutate": "node scripts/mutate.mjs",
+    "stress": "node scripts/stress.mjs"
+  },
+  "keywords": [
+    "idempotency",
+    "deduplication",
+    "ttl",
+    "retention",
+    "retry",
+    "capacity-planning",
+    "exactly-once",
+    "static-analysis",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "author": "LanYangYangCN",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LanYangYangCN/ttlproof.git"
+  }
+}

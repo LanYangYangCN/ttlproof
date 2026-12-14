@@ -1,0 +1,28 @@
+{
+  "name": "short-ttl",
+  "store": {
+    "ttlMs": "1m",
+    "capacity": 1000000,
+    "sweepIntervalMs": 0,
+    "writeDelayMs": "20ms",
+    "reuse": false
+  },
+  "clock": {
+    "source": "wall",
+    "skewMs": "2s"
+  },
+  "traffic": {
+    "arrivalsPerSecond": 10
+  },
+  "retry": {
+    "maxAttempts": 6,
+    "baseDelayMs": "10s",
+    "factor": 2,
+    "capDelayMs": null,
+    "jitter": "none",
+    "attemptTimeoutMs": "5s"
+  },
+  "ordering": "reserve-commit",
+  "releaseOnFailure": true,
+  "targetSurvival": 0.999999
+}

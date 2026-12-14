@@ -1,0 +1,28 @@
+{
+  "name": "write-delay",
+  "store": {
+    "ttlMs": "1m",
+    "capacity": 1000000,
+    "sweepIntervalMs": 0,
+    "writeDelayMs": "8s",
+    "reuse": false
+  },
+  "clock": {
+    "source": "wall",
+    "skewMs": 0
+  },
+  "traffic": {
+    "arrivalsPerSecond": 1
+  },
+  "retry": {
+    "maxAttempts": 2,
+    "baseDelayMs": "10s",
+    "factor": 2,
+    "capDelayMs": null,
+    "jitter": "none",
+    "attemptTimeoutMs": "5s"
+  },
+  "ordering": "reserve-commit",
+  "releaseOnFailure": true,
+  "targetSurvival": 0.999999
+}

@@ -1,0 +1,28 @@
+{
+  "name": "capacity-small",
+  "store": {
+    "ttlMs": "24h",
+    "capacity": 1000,
+    "sweepIntervalMs": 0,
+    "writeDelayMs": 0,
+    "reuse": false
+  },
+  "clock": {
+    "source": "wall",
+    "skewMs": 0
+  },
+  "traffic": {
+    "arrivalsPerSecond": 1200
+  },
+  "retry": {
+    "maxAttempts": 2,
+    "baseDelayMs": "1s",
+    "factor": 2,
+    "capDelayMs": null,
+    "jitter": "none",
+    "attemptTimeoutMs": "1s"
+  },
+  "ordering": "reserve-commit",
+  "releaseOnFailure": true,
+  "targetSurvival": 0.999999
+}

@@ -1,0 +1,28 @@
+{
+  "name": "thin-margin",
+  "store": {
+    "ttlMs": "5m",
+    "capacity": 1000000,
+    "sweepIntervalMs": 0,
+    "writeDelayMs": "20ms",
+    "reuse": false
+  },
+  "clock": {
+    "source": "wall",
+    "skewMs": "2s"
+  },
+  "traffic": {
+    "arrivalsPerSecond": 1
+  },
+  "retry": {
+    "maxAttempts": 3,
+    "baseDelayMs": "1m",
+    "factor": 2,
+    "capDelayMs": null,
+    "jitter": "none",
+    "attemptTimeoutMs": "10s"
+  },
+  "ordering": "reserve-commit",
+  "releaseOnFailure": true,
+  "targetSurvival": 0.999999
+}

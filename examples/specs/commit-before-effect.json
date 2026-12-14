@@ -1,0 +1,28 @@
+{
+  "name": "commit-before-effect",
+  "store": {
+    "ttlMs": "24h",
+    "capacity": 2000000,
+    "sweepIntervalMs": "1m",
+    "writeDelayMs": "20ms",
+    "reuse": false
+  },
+  "clock": {
+    "source": "wall",
+    "skewMs": "2s"
+  },
+  "traffic": {
+    "arrivalsPerSecond": 200
+  },
+  "retry": {
+    "maxAttempts": 5,
+    "baseDelayMs": "30s",
+    "factor": 2,
+    "capDelayMs": "1m",
+    "jitter": "full",
+    "attemptTimeoutMs": "10s"
+  },
+  "ordering": "commit-before-effect",
+  "releaseOnFailure": true,
+  "targetSurvival": 0.999999
+}

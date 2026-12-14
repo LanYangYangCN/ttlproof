@@ -1,0 +1,28 @@
+{
+  "name": "overlap",
+  "store": {
+    "ttlMs": "1h",
+    "capacity": 1000000,
+    "sweepIntervalMs": 0,
+    "writeDelayMs": 0,
+    "reuse": false
+  },
+  "clock": {
+    "source": "wall",
+    "skewMs": 0
+  },
+  "traffic": {
+    "arrivalsPerSecond": 1
+  },
+  "retry": {
+    "maxAttempts": 3,
+    "baseDelayMs": "5s",
+    "factor": 1,
+    "capDelayMs": null,
+    "jitter": "none",
+    "attemptTimeoutMs": "30s"
+  },
+  "ordering": "reserve-commit",
+  "releaseOnFailure": true,
+  "targetSurvival": 0.999999
+}
